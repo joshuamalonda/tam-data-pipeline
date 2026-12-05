@@ -1,0 +1,35 @@
+{
+  "search": {
+    "search_terms": ["your niche keyword", "your second niche keyword", "your third niche keyword"],
+    "towns_by_region": {
+      "Region 1": ["Town A", "Town B", "Town C"],
+      "Region 2": ["Town D", "Town E"]
+    },
+    "city_grids": {
+      "Town A": {"latitude": 51.5000, "longitude": -0.1000, "radius_km": 6}
+    },
+    "grid_spacing_km": 3,
+    "grid_zoom": 14
+  },
+  "area": {
+    "area_name": "Your Area",
+    "districts_by_region": {
+      "Region 1": ["Council Area A", "Council Area B"],
+      "Region 2": ["Council Area C"]
+    }
+  },
+  "classifier": {
+    "rules_version": 1,
+    "answer_field": "is_target_match",
+    "match_label": "target match",
+    "instructions": "You read UK company website text and decide if the company is a [your niche description]. is_target_match: 'yes' ONLY if [your main line of work] is a main line of the company's work AND it serves [your customer type] clients. 'no' if the main work is [neighbouring trades you want to exclude], even if it mentions [your niche] as a minor extra; also 'no' for suppliers, wholesalers, trainers and [excluded customer type]-only firms. 'unsure' only if the text is too thin to tell. domestic_only: 'yes' only if it serves homeowners and nothing else. services: short service names. sectors: client sectors named (e.g. offices, retail, healthcare). summary: one plain sentence on what the company does.",
+    "commercial_keywords": "commercial|industrial|your niche keyword|your other niche keyword",
+    "domestic_keywords": "homeowner|domestic|your home|your consumer keyword"
+  },
+  "website_fetching": {
+    "user_agent": "Mozilla/5.0 (compatible; market-research/1.0)"
+  },
+  "output": {
+    "sheet_tab_name": "Target Market"
+  }
+}
